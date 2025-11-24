@@ -1,0 +1,10 @@
+const getSquareCube = n => ({ square: n * n, cube: n * n * n });
+
+function runProgram(input) {
+    input = input.trim();
+    let num = +input;
+    let result = getSquareCube(num);
+    console.log(`{ square: ${result.square}, cube: ${result.cube} }`);
+}
+
+runProgram(`5`);
